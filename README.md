@@ -18,7 +18,7 @@ This repository contains the source code accompanying the research paper:
 
 ## Abstract
 
-A classical approach for nonlinear model predictive control (MPC) is repeated linearization. However, in data‑driven predictive control (DPC), the model is unavailable, preventing explicit linearization. Instead, existing methods use local data to mimic the linearizing effect. To this end, we focus on increasing the regularization weight for data far from the current operating point. Because first-order approximations typically yield affine models, we propose affine‑weight DPC and derive a prediction error bound to guide the design of its optimal control problem (OCP). We analyze how regularization affects the bound and the predicted trajectory. Finally, we present a numerical case study that validates the theory.
+A classical approach for nonlinear model predictive control (MPC) is repeated linearization. However, in data‑driven predictive control (DPC), the model is unavailable, preventing explicit linearization. Instead, existing methods use local data to mimic the linearizing effect. To this end, we focus on increasing the regularization weight for data far from the current operating point. Because first-order approximations typically yield affine models, we propose affine weight-DPC and derive a prediction error bound to guide the design of its optimal control problem (OCP). We analyze how regularization affects the bound and the predicted trajectory. Finally, we present a numerical case study that validates the theory.
 
 ## Repository Overview
 
